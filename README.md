@@ -328,6 +328,9 @@ Allure reports provide the test name, status, execution duration, failure inform
 - The browser and remote demo application are external dependencies. Network outages, application downtime, session expiration, or changes to the OrangeHRM demo data can affect results.
 - `HelperQueries.java` provides PostgreSQL helper methods, but the current scenario classes do not use it for cleanup or test-data setup.
 - Failure screenshots are only possible when the test has a live WebDriver. Failures during early setup before driver creation may not have browser evidence.
+- <img width="1365" height="621" alt="Screenshot 2026-12-23 002103" src="https://github.com/user-attachments/assets/01c4d05b-d9e0-44ab-bd74-a36ebd6847bd" />
+<img width="1365" height="651" alt="Screenshot 2026-12-23 013722" src="https://github.com/user-attachments/assets/7c4b9e8a-bba0-4472-813b-a1dec0298c6d" />
+
 
 ## Strengths and Future Enhancements
 

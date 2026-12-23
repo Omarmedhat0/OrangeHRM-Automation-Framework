@@ -1,0 +1,40 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="OrangeHRM UI Automation Suite" verbose="1">
+    <test name="LoginTests">
+        <classes>
+            <class name="tests.TestScenarios.UserLoginTest">
+                <methods>
+                    <include name="verifyLoginPageElementsAreAvailable"/>
+                    <include name="verifySuccessfulLoginDisplaysDashboardAndUserInformation"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Employee \Tests">
+        <classes>
+            <class name="tests.TestScenarios.EmployeeSearchTest">
+                <methods>
+                    <include name="verifyUserCanNavigateToPIMFromSideBar"/>
+                    <include name="verifyEmployeeCanBeSearchedUsingRandomFirstName"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Add_EditAndDeleteEmployeeTests">
+        <classes>
+            <class name="tests.TestScenarios.AddAndEditEmployeeTest">
+                <methods>
+                    <!-- Runs the employee creation scenario. -->
+                    <include name="verifyNewEmployeeIsCreatedAndPersisted"/>
+                    <!-- Runs the employee update and deletion scenario. -->
+                    <include name="verifyEmployeeEditsPersistAfterSaveRefreshAndNavigation"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+
+</suite>
